@@ -5,6 +5,10 @@ import multiprocessing
 
 def main():
     multiprocessing.freeze_support()
+    # Frozen workers do not reliably honor PYTHONIOENCODING on Windows.
+    for stream in (sys.stdout, sys.stderr):
+        if stream is not None:
+            stream.reconfigure(encoding='utf-8')
     if len(sys.argv)>1 and sys.argv[1]=='--self-test':
         return self_test(sys.argv[2])
     if len(sys.argv)>1 and sys.argv[1]=='--worker':

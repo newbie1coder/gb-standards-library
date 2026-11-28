@@ -4,10 +4,10 @@ Windows桌面工具：从[国家标准全文公开系统](https://openstd.samr.g
 
 ## 下载与运行
 
-在[Releases](https://github.com/newbie1coder/gb-standards-library/releases)下载 `GBStandards-1.3.0-windows-x64.zip`，完整解压，双击 **GBStandards.exe**。不要单独移动EXE，也不要删除同目录的 `GBStandardsWorker.exe` 或 `_internal`。
+在[Releases](https://github.com/newbie1coder/gb-standards-library/releases)下载 `GBStandards-1.3.1-windows-x64.zip`，完整解压，双击 **GBStandards.exe**。不要单独移动EXE，也不要删除同目录的 `GBStandardsWorker.exe` 或 `_internal`。
 
 - 无需安装Python；Windows x64。当前实测平台为Windows 11。
-- 选择下载目录，点击“增量更新”。已有1.3.0标准库可直接选择原目录。
+- 选择下载目录，点击“增量更新”。已有1.3.1标准库可直接选择原目录。
 - “安全暂停”等待当前步骤结束；“续跑”继续原任务。
 - 配置保存在 `%LOCALAPPDATA%\GBStandards\runtime\settings.json`，任务、账本和PDF保存在所选库目录。
 - 程序未做代码签名；压缩包SHA256见Release附件。
@@ -62,10 +62,11 @@ python -B -m unittest discover -s tests -v
 
 ## 版本与边界
 
-1.3.0支持实际相对路径、暂停续跑、冲突保护与回滚。**分类整理后的库不要再交给1.2.0或更旧程序操作**；不要用旧数据库备份直接覆盖当前账本。
+1.3.1支持实际相对路径、暂停续跑、冲突保护与回滚。**分类整理后的库不要再交给1.2.0或更旧程序操作**；不要用旧数据库备份直接覆盖当前账本。
 
 本发行包含程序，不包含标准PDF、个人账本、下载记录或本地历史证据。下载取决于官网服务与开放情况。TLS校验默认开启；来源与设置中的临时例外只作用于该官网域名。
 
 ## 许可证
 
 本项目按 **AGPL-3.0-only** 发布，完整条款见[LICENSE](LICENSE)。第三方组件遵循各自许可证，详见[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。本工具并非国家标准平台官方客户端。
+

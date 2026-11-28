@@ -12,8 +12,12 @@ def main():
     parser.add_argument('--insecure-official-tls', action='store_true')
     parser.add_argument('--import-baseline', action='store_true', help='接入已有库，使用已验证的2026-11-27中文快照')
     args = parser.parse_args()
-    return library.run_job(args.output, args.resume, args.insecure_official_tls,
-                           args.retry_unavailable, args.import_baseline)
+    try:
+        return library.run_job(args.output, args.resume, args.insecure_official_tls,
+                               args.retry_unavailable, args.import_baseline)
+    except (ValueError, RuntimeError) as exc:
+        print(str(exc), flush=True)
+        return 1
 
 if __name__ == '__main__':
     raise SystemExit(main())

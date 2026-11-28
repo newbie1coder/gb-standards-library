@@ -24,7 +24,7 @@ class App:
         self.events, self.rows, self.tables = queue.Queue(), [], {}
         self.run = None
         settings = lib.read_json(CONFIG, {})
-        root.title('国标中文库 · 1.3.0')
+        root.title('国标中文库 · 1.3.1')
         root.geometry('1200x820'); root.minsize(980, 700)
         root.configure(bg='#eef2f6')
         style = ttk.Style(root); style.theme_use('clam')
@@ -283,6 +283,11 @@ class App:
     def start(self,resume):
         if self.process and self.process.poll() is None:return
         try:
+            if resume:
+                previous=lib.read_json(self.output()/'.gb_tool/latest_job.json',{})
+                if not previous or previous.get('phase')=='completed':
+                    messagebox.showinfo('无需续跑','没有未完成任务；如需获取新目录，请使用“增量更新”。')
+                    return
             output=self.output();meta=output/'.gb_tool';meta.mkdir(parents=True,exist_ok=True)
             lib.save_json(CONFIG,{'output':str(output)})
             command=lib.command('run_all.py', ['--output', output])
