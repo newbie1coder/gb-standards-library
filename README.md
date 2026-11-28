@@ -69,4 +69,3 @@ python -B -m unittest discover -s tests -v
 ## 许可证
 
 本项目按 **AGPL-3.0-only** 发布，完整条款见[LICENSE](LICENSE)。第三方组件遵循各自许可证，详见[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。本工具并非国家标准平台官方客户端。
-

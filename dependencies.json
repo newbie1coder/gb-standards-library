@@ -1,0 +1,94 @@
+[
+  {
+    "name": "altgraph",
+    "version": "0.17.5"
+  },
+  {
+    "name": "beautifulsoup4",
+    "version": "4.14.3"
+  },
+  {
+    "name": "ddddocr",
+    "version": "1.6.1"
+  },
+  {
+    "name": "et_xmlfile",
+    "version": "2.0.0"
+  },
+  {
+    "name": "flatbuffers",
+    "version": "25.12.19"
+  },
+  {
+    "name": "mpmath",
+    "version": "1.3.0"
+  },
+  {
+    "name": "numpy",
+    "version": "2.3.5"
+  },
+  {
+    "name": "onnxruntime",
+    "version": "1.24.4"
+  },
+  {
+    "name": "opencv-python",
+    "version": "4.13.0.92"
+  },
+  {
+    "name": "openpyxl",
+    "version": "3.1.5"
+  },
+  {
+    "name": "packaging",
+    "version": "26.4"
+  },
+  {
+    "name": "pefile",
+    "version": "2024.8.26"
+  },
+  {
+    "name": "pillow",
+    "version": "12.1.1"
+  },
+  {
+    "name": "pip",
+    "version": "25.2"
+  },
+  {
+    "name": "protobuf",
+    "version": "7.36.2"
+  },
+  {
+    "name": "pyinstaller",
+    "version": "6.22.3"
+  },
+  {
+    "name": "pyinstaller-hooks-contrib",
+    "version": "2026.10"
+  },
+  {
+    "name": "PyMuPDF",
+    "version": "1.27.2.2"
+  },
+  {
+    "name": "pywin32-ctypes",
+    "version": "0.2.3"
+  },
+  {
+    "name": "setuptools",
+    "version": "84.2.1"
+  },
+  {
+    "name": "soupsieve",
+    "version": "4.1.3"
+  },
+  {
+    "name": "sympy",
+    "version": "1.14.0"
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0"
+  }
+]

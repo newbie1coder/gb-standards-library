@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.build-env/
+.build-cache/
+.codex-tmp/
+dist/
+runtime/
+*.sqlite3
+*.pdf
+*.pdf.part
+history/
+baseline/
+catalog_latest/
+catalog_20261127_refresh/
+releases/
+_vendor/
